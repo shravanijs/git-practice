@@ -11,8 +11,8 @@
 - **Tree:** stores the list of files in a folder.
 - **Blob:** stores the contents of one file.
 ## Branches
-Branch: a separate line of work that starts from main and has its own commits until I merge it.
-Merge conflict: happens when two branches change the same part of a file differently, so I have to choose what to keep.
+- **Branch:** a separate line of work that starts from main and has its own commits until I merge it.
+- **Merge conflict:** happens when two branches change the same part of a file differently, so I have to choose what to keep.
 ## Diff, stash and tags
 - **git diff:** shows changes I haven't staged yet. `git diff --staged` shows what will go into the next commit.
 - **git stash:** puts unfinished changes away so I can work on something else, then `git stash pop` brings them back.
